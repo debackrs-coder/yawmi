@@ -77,7 +77,7 @@ function weekdayFromDate(value: string): number | null {
   const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value.trim());
   if (iso) return new Date(Number(iso[1]), Number(iso[2]) - 1, Number(iso[3])).getDay();
   const dmy = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(value.trim());
-  if (dmy) return new Date(Number(dmy[3]), Number(dmy[2]) - 1, Number(iso[3])).getDay();
+  if (dmy) return new Date(Number(dmy[3]), Number(dmy[2]) - 1, Number(dmy[1])).getDay();
   return null;
 }
 
