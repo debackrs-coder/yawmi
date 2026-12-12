@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+.env*
+.dev.vars*
+*.tsbuildinfo
+test-results
+playwright-report
+.DS_Store
+deploy/.secrets
+deploy/cron-url.txt
+.wrangler
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
