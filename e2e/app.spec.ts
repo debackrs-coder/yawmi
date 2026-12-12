@@ -145,7 +145,7 @@ test.describe('يومي — الوظائف الأساسية', () => {
       await expect(page.locator('.countdown').first()).toBeVisible();
 
       await page.goto('/schedule/');
-      await expect(page.getByText('لمحة أسبوعية')).toBeVisible();
+      await expect(page.getByText('لمحة عن الأسبوع')).toBeVisible();
     } finally {
       await context.setOffline(false);
     }
@@ -163,7 +163,7 @@ test.describe('يومي — الوظائف الأساسية', () => {
     await page.goto('/');
     const registered = await page.evaluate(async () => {
       const reg = await navigator.serviceWorker.getRegistration();
-      break;
+      return Boolean(reg);
     });
     expect(registered).toBe(true);
   });
